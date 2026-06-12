@@ -50,7 +50,6 @@ The dataset contains solar energy generation and weather-related features. Detai
 Evaluated models using :
 - R² Score
 - Mean Absolute Error (MAE)
-- Mean Squared Error (MSE)
 - Root Mean Squared Error (RMSE)
 
 ## Results
