@@ -1,2 +1,0 @@
-#Project Overview
-This project focuses on predicting solar energy production using historical weather and environmental data through Machine Learning techniques. The goal is to develop an accurate predictive model that can help optimize energy planning, improve grid management, and support sustainable energy utilization.
