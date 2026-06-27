@@ -52,9 +52,5 @@ Evaluated models using :
 - Mean Absolute Error (MAE)
 - Root Mean Squared Error (RMSE)
 
-## Results
-- Best Model : Random Forest Regressor
-- Accuracy : 99.60%
-
 ## Author
 Bhoday Jasmeet Singh
